@@ -24,8 +24,8 @@ CKB_RPC_URL=https://mainnet.ckb.dev/rpc
 It is not necessary.
 
 ```bash
-git clone https://github.com/Daryl-L/ckbstats.git agnet
-cd server && yarn agnet
+git clone https://github.com/Daryl-L/ckbstats.git agent
+cd server && yarn agent
 ```
 
 Modify or create the `.env` file in packages/agent

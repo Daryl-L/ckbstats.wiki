@@ -10,7 +10,7 @@ git clone https://github.com/Daryl-L/ckbstats.git server
 cd server && yarn server
 ```
 
-Modify the `.env` file
+Modify or create the `.env` file in packages/server
 
 ```
 SERVER_PORT=3002
@@ -28,7 +28,7 @@ git clone https://github.com/Daryl-L/ckbstats.git agnet
 cd server && yarn agnet
 ```
 
-Modify the `.env` file
+Modify or create the `.env` file in packages/agent
 
 ```
 SERVER_PORT=3002
@@ -47,7 +47,7 @@ git clone https://github.com/Daryl-L/ckbstats.git ui
 cd server && yarn ui
 ```
 
-Modify the `.env` file
+Modify or create the `.env` file in packages/ui
 
 ```
 REACT_APP_SERVER_URL=your server api url

@@ -2,6 +2,12 @@ Welcome to the ckbstats wiki!
 
 ## How to deploy
 
+### Minimum requirements
+
+| Components | Version | Description |
+|----------|-------------|-------------|
+| [Node](https://nodejs.org/dist/) | &ge; v16.19.0 | NodeJs programming language |
+
 ### server
 First, we should start server.
 

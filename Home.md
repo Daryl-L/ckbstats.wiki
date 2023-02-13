@@ -7,6 +7,7 @@ Welcome to the ckbstats wiki!
 | Components | Version | Description |
 |----------|-------------|-------------|
 | [Node](https://nodejs.org/dist/) | &ge; v16.19.0 | NodeJs programming language |
+| [CKB](https://github.com/nervosnetwork/ckb) | &ge; v0.101.0 | CKB Nodes |
 
 ### server
 First, we should start server.

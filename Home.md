@@ -1,24 +1,36 @@
 Welcome to the ckbstats wiki!
 
-## How to deploy
+# How to deploy
 
-### Minimum requirements
+## Minimum requirements
 
 | Components | Version | Description |
 |----------|-------------|-------------|
 | [Node](https://nodejs.org/dist/) | &ge; v16.19.0 | NodeJs programming language |
 | [CKB](https://github.com/nervosnetwork/ckb) | &ge; v0.101.0 | CKB Nodes |
 
-### server
-First, we should start server.
+## Run ckbstats
 
-```bash
-git clone https://github.com/Daryl-L/ckbstats.git server
-cd server && yarn server
+### Run CKB node
+First we need a ckb node, [quick start reference](https://github.com/nervosnetwork/ckb/blob/develop/docs/quick-start.md).
+
+
+### Clone and install dependencies
+In the second step we need to clone the code and install the dependencies
+```shell
+$ git clone https://github.com/Daryl-L/ckbstats.git
+$ cd ckbstats
+$ yarn
 ```
 
-Modify or create the `.env` file in packages/server
+### server
+**Modify or create the `.env` file in packages/server**
 
+```shll
+$ vim packages/server/.env
+```
+
+**Save the following to an .env file**
 ```
 SERVER_PORT=3002
 CKB_NETWORK=AGGRON
@@ -26,16 +38,24 @@ CKB_INDEXER_URL=https://mainnet.ckb.dev/index
 CKB_RPC_URL=https://mainnet.ckb.dev/rpc
 ```
 
+**Start Service**
+```bash
+$ yarn server
+```
+
+
+
 ### agent
 
 It is not necessary.
 
-```bash
-git clone https://github.com/Daryl-L/ckbstats.git agent
-cd server && yarn agent
+**Modify or create the `.env` file in file in packages/agent**
+
+```shell
+$ vim packages/agent/.env
 ```
 
-Modify or create the `.env` file in packages/agent
+**Save the following to an .env file**
 
 ```
 SERVER_PORT=3002
@@ -46,19 +66,29 @@ CKBSTATS_URL=http://localhost:3002/report
 CKBSTATS_NAME=test1
 ```
 
-### server
-Finally, we should start ui.
-
+**Start Service**
 ```bash
-git clone https://github.com/Daryl-L/ckbstats.git ui
-cd server && yarn ui
+$ yarn agent
 ```
 
-Modify or create the `.env` file in packages/ui
+### ui
+Finally, we should start ui.
 
+**Modify or create the `.env` file in packages/ui**
+
+```shll
+$ vim packages/ui/.env
+```
+
+**Save the following to an .env file**
 ```
 REACT_APP_SERVER_URL=your server api url
 PORT=3001
+```
+
+**Start Service**
+```bash
+$ yarn ui
 ```
 
 ## Datasource

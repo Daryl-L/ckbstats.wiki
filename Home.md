@@ -103,9 +103,9 @@ LAST BLOCK: the current timestamp sub the block timestamp from rpc `get_block_by
 
 AVG BLOCK TIME: the average block times in one epoch.
 
-AVG NETWORK HASHRATE: difficulty from rpc `get_block_chain_info` to mod the average block time.
+AVG NETWORK HASHRATE: difficulty from rpc `get_blockchain_info` to mod the average block time.
 
-DIFFICULTY: difficulty from rpc `get_block_chain_info`.
+DIFFICULTY: difficulty from rpc `get_blockchain_info`.
 
 BLOCK TIME: a set of time for past 50 blocks.
 

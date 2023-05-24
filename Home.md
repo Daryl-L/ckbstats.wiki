@@ -47,7 +47,7 @@ $ yarn server
 
 ### agent
 
-It is not necessary.
+It is not necessary if you only want to launch the website.
 
 **Modify or create the `.env` file in file in packages/agent**
 
